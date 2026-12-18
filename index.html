@@ -13,7 +13,16 @@ a{color:#E9E7FF;text-decoration:none}a:hover{color:#FFFFFF}
 @keyframes flota{from{transform:translateY(-6px)}to{transform:translateY(6px)}}
 @keyframes orbita{from{offset-distance:0%}to{offset-distance:100%}}
 @media (prefers-reduced-motion: reduce){.orbita{animation:none !important}}
-@media (max-width: 640px){header{border-radius:24px !important}}
+@media (max-width: 640px){
+.navlink{display:none !important}
+header{border-radius:999px !important}
+.avatar-wrap{transform:scale(.7);transform-origin:top center;margin-bottom:-150px}
+section{padding-top:44px !important;padding-bottom:44px !important}
+.stats{padding-top:0 !important}
+.stats p:first-child{font-size:34px !important}
+.feat{grid-template-columns:1fr !important}
+.sklabel{flex:0 0 100% !important}
+}
 </style>
 </head>
 <body>
@@ -26,10 +35,10 @@ a{color:#E9E7FF;text-decoration:none}a:hover{color:#FFFFFF}
 <header style="display: flex; flex-wrap: wrap; gap: 12px 20px; justify-content: space-between; align-items: center; background: rgba(20,22,42,0.8); border: 1px solid #262A4A; border-radius: 999px; padding: 10px 12px 10px 26px">
 <a href="#inicio" style="font-family: Sora, sans-serif; font-weight: 800; font-size: 20px; letter-spacing: -0.02em">Diego<span style="color: #22D3EE">.</span>dev</a>
 <nav aria-label="Secciones" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 22px; font-size: 14px; font-weight: 500">
-<a href="#sobre-mi" style="color: #B7B4D6; padding: 10px 0">Sobre mí</a>
-<a href="#experiencia" style="color: #B7B4D6; padding: 10px 0">Experiencia</a>
-<a href="#trabajo" style="color: #B7B4D6; padding: 10px 0">Mi trabajo</a>
-<a href="#formacion" style="color: #B7B4D6; padding: 10px 0">Formación</a>
+<a href="#sobre-mi" class="navlink" style="color: #B7B4D6; padding: 10px 0">Sobre mí</a>
+<a href="#experiencia" class="navlink" style="color: #B7B4D6; padding: 10px 0">Experiencia</a>
+<a href="#trabajo" class="navlink" style="color: #B7B4D6; padding: 10px 0">Mi trabajo</a>
+<a href="#formacion" class="navlink" style="color: #B7B4D6; padding: 10px 0">Formación</a>
 <a href="#trabajo" style="background: #8B5CF6; color: #FFFFFF; padding: 11px 20px; border-radius: 999px; font-weight: 600">Ver mi trabajo</a>
 </nav>
 </header>
@@ -52,7 +61,7 @@ a{color:#E9E7FF;text-decoration:none}a:hover{color:#FFFFFF}
 </div>
 
 <div style="flex: 1 1 400px; min-width: 0; display: flex; justify-content: center">
-<div style="position: relative; width: 420px; max-width: 100%; height: 500px">
+<div class="avatar-wrap" style="position: relative; width: 420px; max-width: 100%; height: 500px">
 <div aria-hidden="true" style="position: absolute; left: 50%; top: 265px; width: 424px; height: 424px; margin: -212px 0 0 -212px; border-radius: 50%; border: 1px dashed rgba(167,139,250,0.22); z-index: 1">
 <span class="orbita" style="position: absolute; left: 0; top: 0; offset-path: circle(212px at 50% 50%); offset-rotate: 0deg; offset-anchor: center; offset-distance: 0.0%; animation: orbita 50s linear infinite; animation-delay: 0.0s; display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #E9E7FF; background: #14162A; border: 1px solid #3A3F6B; padding: 6px 12px 6px 10px; border-radius: 999px; box-shadow: 0 6px 18px rgba(0,0,0,0.35)"><span style="width: 8px; height: 8px; border-radius: 50%; background: #22D3EE; box-shadow: 0 0 8px #22D3EE"></span>Python</span>
 <span class="orbita" style="position: absolute; left: 0; top: 0; offset-path: circle(212px at 50% 50%); offset-rotate: 0deg; offset-anchor: center; offset-distance: 10.0%; animation: orbita 50s linear infinite; animation-delay: -5.0s; display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #E9E7FF; background: #14162A; border: 1px solid #3A3F6B; padding: 6px 12px 6px 10px; border-radius: 999px; box-shadow: 0 6px 18px rgba(0,0,0,0.35)"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FBBF24; box-shadow: 0 0 8px #FBBF24"></span>JavaScript</span>
@@ -107,7 +116,7 @@ a{color:#E9E7FF;text-decoration:none}a:hover{color:#FFFFFF}
 </div>
 </section>
 
-<section aria-label="En cifras" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 16px; padding-bottom: 72px">
+<section aria-label="En cifras" class="stats" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); gap: 16px; padding-bottom: 72px">
 <div style="background: #14162A; border: 1px solid #262A4A; border-radius: 22px; padding: 24px"><p style="margin: 0; font-family: Sora, sans-serif; font-size: 44px; font-weight: 800; color: #22D3EE; line-height: 1.1">4</p><p style="margin: 4px 0 0; color: #B7B4D6">soluciones construidas de principio a fin</p></div>
 <div style="background: #14162A; border: 1px solid #262A4A; border-radius: 22px; padding: 24px"><p style="margin: 0; font-family: Sora, sans-serif; font-size: 44px; font-weight: 800; color: #A78BFA; line-height: 1.1">IA</p><p style="margin: 4px 0 0; color: #B7B4D6">asistentes conversacionales con remarketing</p></div>
 <div style="background: #14162A; border: 1px solid #262A4A; border-radius: 22px; padding: 24px"><p style="margin: 0; font-family: Sora, sans-serif; font-size: 44px; font-weight: 800; color: #F472B6; line-height: 1.1">RPA</p><p style="margin: 4px 0 0; color: #B7B4D6">plataforma con 15 módulos de consulta hecha por mí</p></div>
@@ -201,7 +210,7 @@ a{color:#E9E7FF;text-decoration:none}a:hover{color:#FFFFFF}
 <span style="align-self: flex-start; font-size: 11px; font-weight: 700; color: #07080F; background: #F472B6; padding: 3px 10px; border-radius: 999px">Proyecto destacado · RPA + IA</span>
 <h3 style="margin: 0; font-family: Sora, sans-serif; font-size: 30px; line-height: 1.1; letter-spacing: -0.02em">Plataforma de automatización RPA</h3>
 <p style="margin: 0; color: #CFCCEA; font-size: 15px; line-height: 1.55">Plataforma completa, hecha por mí de principio a fin, que consulta de forma masiva a las entidades oficiales de Colombia, lee documentos con IA y entrega resultados por pantalla, Excel o API.</p>
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px"><div style="background: #0D0E1C; border: 1px solid #262A4A; border-radius: 14px; padding: 12px 14px"><p style="margin: 0; font-family: Sora, sans-serif; font-weight: 800; font-size: 17px; color: #F472B6">15 bots</p><p style="margin: 2px 0 0; font-size: 13px; color: #B7B4D6; line-height: 1.45">ADRES, RUES, RUNT, VUR, Registraduría, Procuraduría, Policía, Rama Judicial y más</p></div><div style="background: #0D0E1C; border: 1px solid #262A4A; border-radius: 14px; padding: 12px 14px"><p style="margin: 0; font-family: Sora, sans-serif; font-weight: 800; font-size: 17px; color: #F472B6">IA</p><p style="margin: 2px 0 0; font-size: 13px; color: #B7B4D6; line-height: 1.45">lectura de certificados de tradición con OCR + OpenAI</p></div><div style="background: #0D0E1C; border: 1px solid #262A4A; border-radius: 14px; padding: 12px 14px"><p style="margin: 0; font-family: Sora, sans-serif; font-weight: 800; font-size: 17px; color: #F472B6">Masivo</p><p style="margin: 2px 0 0; font-size: 13px; color: #B7B4D6; line-height: 1.45">carga por Excel, lotes y seguimiento en tiempo real</p></div><div style="background: #0D0E1C; border: 1px solid #262A4A; border-radius: 14px; padding: 12px 14px"><p style="margin: 0; font-family: Sora, sans-serif; font-weight: 800; font-size: 17px; color: #F472B6">API</p><p style="margin: 2px 0 0; font-size: 13px; color: #B7B4D6; line-height: 1.45">endpoints, webhooks y facturación por consumo</p></div></div>
+<div class="feat" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px"><div style="background: #0D0E1C; border: 1px solid #262A4A; border-radius: 14px; padding: 12px 14px"><p style="margin: 0; font-family: Sora, sans-serif; font-weight: 800; font-size: 17px; color: #F472B6">15 bots</p><p style="margin: 2px 0 0; font-size: 13px; color: #B7B4D6; line-height: 1.45">ADRES, RUES, RUNT, VUR, Registraduría, Procuraduría, Policía, Rama Judicial y más</p></div><div style="background: #0D0E1C; border: 1px solid #262A4A; border-radius: 14px; padding: 12px 14px"><p style="margin: 0; font-family: Sora, sans-serif; font-weight: 800; font-size: 17px; color: #F472B6">IA</p><p style="margin: 2px 0 0; font-size: 13px; color: #B7B4D6; line-height: 1.45">lectura de certificados de tradición con OCR + OpenAI</p></div><div style="background: #0D0E1C; border: 1px solid #262A4A; border-radius: 14px; padding: 12px 14px"><p style="margin: 0; font-family: Sora, sans-serif; font-weight: 800; font-size: 17px; color: #F472B6">Masivo</p><p style="margin: 2px 0 0; font-size: 13px; color: #B7B4D6; line-height: 1.45">carga por Excel, lotes y seguimiento en tiempo real</p></div><div style="background: #0D0E1C; border: 1px solid #262A4A; border-radius: 14px; padding: 12px 14px"><p style="margin: 0; font-family: Sora, sans-serif; font-weight: 800; font-size: 17px; color: #F472B6">API</p><p style="margin: 2px 0 0; font-size: 13px; color: #B7B4D6; line-height: 1.45">endpoints, webhooks y facturación por consumo</p></div></div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #CFCCEA; border: 1px solid #3A3F6B; border-radius: 8px; padding: 4px 10px">Astro + React</span><span style="color: #3A3F6B">→</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #CFCCEA; border: 1px solid #3A3F6B; border-radius: 8px; padding: 4px 10px">FastAPI</span><span style="color: #3A3F6B">→</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #CFCCEA; border: 1px solid #3A3F6B; border-radius: 8px; padding: 4px 10px">Redis</span><span style="color: #3A3F6B">→</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #CFCCEA; border: 1px solid #3A3F6B; border-radius: 8px; padding: 4px 10px">Docker</span><span style="color: #3A3F6B">→</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #CFCCEA; border: 1px solid #3A3F6B; border-radius: 8px; padding: 4px 10px">OCR + OpenAI</span><span style="color: #3A3F6B">→</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #CFCCEA; border: 1px solid #3A3F6B; border-radius: 8px; padding: 4px 10px">PostgreSQL · MariaDB</span></div>
 </div>
 <div aria-hidden="true" style="flex: 1 1 260px; min-width: 0; background: #0D0E1C; border: 1px solid #3A3F6B; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; justify-content: center; gap: 12px">
@@ -289,7 +298,7 @@ a{color:#E9E7FF;text-decoration:none}a:hover{color:#FFFFFF}
 <div style="display: flex; flex-direction: column; gap: 14px">
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
-<span style="flex: 0 0 150px; font-size: 13px; font-weight: 600; color: #22D3EE">Lenguajes</span>
+<span class="sklabel" style="flex: 0 0 150px; font-size: 13px; font-weight: 600; color: #22D3EE">Lenguajes</span>
 
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; background: #07080F; border: 1px solid #3A3F6B; padding: 6px 12px; border-radius: 10px">Python</span>
 
@@ -306,7 +315,7 @@ a{color:#E9E7FF;text-decoration:none}a:hover{color:#FFFFFF}
 </div>
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
-<span style="flex: 0 0 150px; font-size: 13px; font-weight: 600; color: #A78BFA">Frameworks</span>
+<span class="sklabel" style="flex: 0 0 150px; font-size: 13px; font-weight: 600; color: #A78BFA">Frameworks</span>
 
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; background: #07080F; border: 1px solid #3A3F6B; padding: 6px 12px; border-radius: 10px">FastAPI</span>
 
@@ -325,7 +334,7 @@ a{color:#E9E7FF;text-decoration:none}a:hover{color:#FFFFFF}
 </div>
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
-<span style="flex: 0 0 150px; font-size: 13px; font-weight: 600; color: #F472B6">Bases de datos</span>
+<span class="sklabel" style="flex: 0 0 150px; font-size: 13px; font-weight: 600; color: #F472B6">Bases de datos</span>
 
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; background: #07080F; border: 1px solid #3A3F6B; padding: 6px 12px; border-radius: 10px">PostgreSQL</span>
 
@@ -340,7 +349,7 @@ a{color:#E9E7FF;text-decoration:none}a:hover{color:#FFFFFF}
 </div>
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
-<span style="flex: 0 0 150px; font-size: 13px; font-weight: 600; color: #34D399">IA y automatización</span>
+<span class="sklabel" style="flex: 0 0 150px; font-size: 13px; font-weight: 600; color: #34D399">IA y automatización</span>
 
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; background: #07080F; border: 1px solid #3A3F6B; padding: 6px 12px; border-radius: 10px">UiPath</span>
 
@@ -359,7 +368,7 @@ a{color:#E9E7FF;text-decoration:none}a:hover{color:#FFFFFF}
 </div>
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
-<span style="flex: 0 0 150px; font-size: 13px; font-weight: 600; color: #FBBF24">Integración y DevOps</span>
+<span class="sklabel" style="flex: 0 0 150px; font-size: 13px; font-weight: 600; color: #FBBF24">Integración y DevOps</span>
 
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; background: #07080F; border: 1px solid #3A3F6B; padding: 6px 12px; border-radius: 10px">Docker</span>
 
